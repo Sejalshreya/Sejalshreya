@@ -1,205 +1,156 @@
-# Hi, I'm Sejal Shreya! 👋
+# Hi there, I'm Sejal Shreya! 👋
 
-### Data Science Undergraduate | Software Development Enthusiast | AI & ML Explorer
+### B.Tech CSE (Data Science) | Aspiring Data Scientist & Software Developer
 
-🎓 B.Tech Computer Science & Engineering (Data Science)  
-🏫 Dayananda Sagar University, Bengaluru  
-📍 India | Expected Graduation: 2028
+📍 Bengaluru, India
 
-I am passionate about problem-solving, building practical applications, and exploring the fields of Data Science, Artificial Intelligence and Software Development.
+I'm a Computer Science student specializing in Data Science at Dayananda Sagar University. I'm passionate about problem-solving, software development, data-driven solutions and building practical technology projects.
+
+- 🎓 B.Tech CSE (Data Science), Dayananda Sagar University (2024–2028)
+- 📊 Current CGPA: **8.3**
+- 💻 Practicing Data Structures & Algorithms using C++
+- 🤖 Exploring Machine Learning, Data Science and AI
+- 🚀 Interested in building real-world software and IoT solutions
 
 ---
 
 ## 🌐 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sejalshreya)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sejalshreya/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sejalshreya004@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sejalshreya/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Sejalshreya)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Sejalshreya/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sejalshreya004@gmail.com)
 
 ---
 
-## 👩‍💻 About Me
+## 🛠️ Technical Skills
 
-- 🎓 Pursuing B.Tech in CSE (Data Science).
-- 📊 Current CGPA: **8.3**
-- 💻 Practising Data Structures and Algorithms using C++.
-- 🐍 Developing programming and problem-solving skills with Python.
-- 📈 Interested in Data Science, Machine Learning and Data Analytics.
-- 🌐 Exploring backend development and software engineering.
-- 🔌 Building projects involving IoT, automation and intelligent systems.
-- 🏆 Participated in Smart India Hackathon 2025 and Code Clash 2026.
+**Programming Languages**
 
----
-
-## 🛠️ Tech Stack
-
-### Programming Languages
-
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-Basics-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### Data Science & Visualization
+**Data Science & Visualization**
 
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-Basics-102230?style=for-the-badge)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-Basics-102A43?style=for-the-badge)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
 
-### Web Development & Backend
+**Core Computer Science**
+
+![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-2563EB?style=for-the-badge)
+![DBMS](https://img.shields.io/badge/DBMS-16A34A?style=for-the-badge)
+![OOP](https://img.shields.io/badge/Object_Oriented_Programming-9333EA?style=for-the-badge)
+
+**Development & IoT Tools**
 
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
-
-### IoT & Hardware
-
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
-![LoRa](https://img.shields.io/badge/LoRa-00AEEF?style=for-the-badge)
-![IoT](https://img.shields.io/badge/IoT-0078D4?style=for-the-badge)
-
-### Core Computer Science
-
-- Data Structures and Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- Computer Organization and Architecture
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. Smart Real-Time Monitoring & Inspection Platform
+### 1. Smart Voltage Breakage Detection System
 
-**SIH Problem Statement: 26095**
+**Tech Stack:** Python, Flask, IoT, LoRa
 
-`Next.js` `FastAPI` `PostgreSQL` `React Native` `Expo` `YOLOv8`
+- Developed a monitoring dashboard for detecting faults in low-voltage distribution lines.
+- Integrated sensor-based monitoring using accelerometer, gyroscope and current sensor data.
+- Implemented pole health monitoring, role-based access and task assignment.
 
-A multi-platform monitoring and inspection system designed to connect government dashboards, backend services and field inspectors.
+🔗 [View Repository](https://github.com/Sejalshreya/Overhead-Conductor-Fault-Detection)
 
-- Developed a Next.js dashboard for central and state-level monitoring.
-- Built FastAPI services for authentication, geofencing, evidence management and anomaly detection.
-- Integrated an Expo/React Native mobile application for inspectors.
-- Implemented real-time data synchronization between the mobile application and dashboard using a shared PostgreSQL database.
-- Integrated YOLOv8-based person detection using a live CCTV stream.
+### 2. AI-Powered Smart Window Ventilation System
 
-🔗 [View Team GitHub Repository](https://github.com/vishwasmutha/SIH-)
+**Tech Stack:** ESP32, Python, Flask, IoT
 
-### 2. Smart Voltage Breakage Detection System
+- Built an intelligent ventilation system using environmental and presence sensors.
+- Automated window control using temperature, humidity, light and rain conditions.
+- Developed real-time monitoring and manual override functionality.
 
-**Smart India Hackathon 2025 | Team Synktra**
+🔗 [View Repository](https://github.com/Sejalshreya/automatic-window-ventilation)
 
-`Python` `Flask` `LoRa` `IoT`
+🌐 [Live Demo](https://resilient-sopapillas-d306e1.netlify.app/)
 
-A monitoring solution designed to identify faults in low-voltage overhead distribution conductors.
+### 3. Smart Real-Time Monitoring & Inspection Platform
 
-- Developed a web dashboard for monitoring distribution poles and detecting faults.
-- Integrated accelerometer, gyroscope and current sensor data using simulated LoRa communication.
-- Implemented role-based access, pole health monitoring and task assignment features.
-- Selected for the Smart India Hackathon 2025 internal hackathon.
+**Tech Stack:** Next.js, FastAPI, PostgreSQL, React Native, YOLOv8
 
-🔗 [View GitHub Repository](https://github.com/Sejalshreya/Overhead-Conductor-Fault-Detection)
+- Contributed to a real-time monitoring and inspection platform for field operations.
+- Worked on dashboard, backend APIs and mobile inspection workflows.
+- Integrated person detection using YOLOv8.
 
-### 3. AI-Powered Smart Window Ventilation System
-
-**Team InnovateX**
-
-`ESP32` `Python` `Flask` `IoT` `JavaScript` `Chart.js`
-
-An automated environmental control system designed to improve indoor ventilation and energy efficiency.
-
-- Developed an automated ventilation system using ESP32 and environmental sensors.
-- Integrated PIR, LDR, AHT10 and rain sensors for environmental monitoring.
-- Implemented rule-based AI decision logic for automated ventilation.
-- Integrated servo-based window control with manual override.
-- Built a real-time dashboard for environmental monitoring.
-
-🔗 [View GitHub Repository](https://github.com/Sejalshreya/automatic-window-ventilation)
+🔗 [View Team Repository](https://github.com/vishwasmutha/SIH-)
 
 ### 4. RF Signal Intelligence Dashboard
 
-**Code Clash Hackathon | Dayananda Sagar University | April 2026**
+**Tech Stack:** Python, Streamlit, Signal Processing
 
-`Python` `Streamlit` `Machine Learning` `Signal Processing`
+- Developed an interactive dashboard for RF signal visualization.
+- Explored spectrogram analysis and signal classification.
+- Designed categories for Friendly, Unknown and Hostile signal identification.
 
-An interactive dashboard for RF signal visualization, spectrogram analysis and signal classification.
-
-- Developed an interactive dashboard for RF signal monitoring.
-- Worked on spectrogram analysis and signal visualization.
-- Implemented an ML-based classification pipeline for Friendly, Unknown and Hostile signal categories.
-- Created visual status indicators for signal monitoring and analysis.
-
-🔗 [View Team GitHub Repository](https://github.com/Saadgipuniwala/rf-signal-dashboard-synktra)
-
-### 5. LeetCode Solutions
-
-`C++` `Data Structures` `Algorithms`
-
-- Practising Data Structures and Algorithms through coding challenges.
-- Maintaining C++ solutions to strengthen problem-solving skills.
-- Improving programming fundamentals through regular practice.
-
-🔗 [View My LeetCode Solutions](https://github.com/Sejalshreya/LeetCode)
+🔗 [View Team Repository](https://github.com/Saadgipuniwala/rf-signal-dashboard-synktra)
 
 ---
 
-## 🏆 Certifications & Achievements
+## 🧩 LeetCode & Problem Solving
 
-- ☁️ AWS Certified Cloud Practitioner – CLF-C02 | Score: 896/1000
-- 📊 NPTEL Big Data Computing – Elite, IIT Kanpur | 72%
-- 🐍 NPTEL Python for Data Science – Elite, IIT Madras | 76%
-- 🧮 MATLAB Onramp – MathWorks | 2026
-- ⚙️ Simulink Onramp – MathWorks | 2026
-- 🗄️ Database Foundations Certification – Oracle Academy | 2026
-- 📈 Introduction to Data Visualization – Simplilearn SkillUp | 2026
-- 🔌 Three-Day Hands-on IoT Workshop – Karunadu Technologies
-- 💻 Python and C for Problem-Solving Bridge Course – DSU
-- 🏅 Smart India Hackathon 2025 – Internal Hackathon Selection
-- 🚀 Code Clash Hackathon – Dayananda Sagar University | April 2026
+[![LeetCode Profile](https://img.shields.io/badge/Visit_My_LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Sejalshreya/)
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/Sejalshreya?theme=dark&font=Baloo&ext=heatmap)
+
+🔗 [My LeetCode Solutions on GitHub](https://github.com/Sejalshreya/LeetCode)
+
+---
+
+## 🏆 Certifications
+
+- AWS Certified Cloud Practitioner (CLF-C02) — Score: 896/1000
+- NPTEL Big Data Computing — Elite, IIT Kanpur
+- NPTEL Python for Data Science — Elite, IIT Madras
+- MATLAB Onramp — MathWorks
+- Simulink Onramp — MathWorks
+- Database Foundations — Oracle Academy
+- Introduction to Data Visualization — Simplilearn SkillUp
+- Three-Day Hands-on IoT Workshop — Karunadu Technologies
+
+---
+
+## 🥇 Achievements
+
+- Selected in Smart India Hackathon 2025 Internal Hackathon.
+- Participated in Code Clash Hackathon, Dayananda Sagar University, April 2026.
+- Completed multiple academic and practical projects involving Data Science, IoT and Software Development.
 
 ---
 
 ## 🎓 Education
 
-| Qualification | Institution | Year |
-|---|---|---|
-| B.Tech CSE (Data Science) | Dayananda Sagar University | 2024–2028 |
-| Class XII – PCMC | Dr. DY Patil Pushapalata Patil International School | 2023 |
-| Class X | DAV Public School | 2021 |
+**B.Tech — Computer Science and Engineering (Data Science)**  
+Dayananda Sagar University, Bengaluru  
+2024–2028 | CGPA: **8.3**
 
----
+**Class XII — PCMC**  
+Dr. DY Patil Pushapalata Patil International School, Bihar | 2023
 
-## 🔬 Research Work
-
-**An IoT-Based Smart Window Ventilation System for Automated Environmental Control and Energy Efficiency**
-
-Exploring IoT-based automation, environmental sensing and intelligent decision-making for energy-efficient ventilation systems.
-
----
-
-## 📚 Currently Learning
-
-- Data Structures and Algorithms
-- Advanced C++ and problem solving
-- Python for Data Science
-- SQL and Database Management
-- Machine Learning fundamentals
-- Data Analytics and Visualization
-- Software Development
+**Class X**  
+DAV Public School, Bihar | 2021
 
 ---
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sejalshreya&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sejalshreya&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sejalshreya&layout=compact&theme=tokyonight&hide_border=true)
 
@@ -207,6 +158,6 @@ Exploring IoT-based automation, environmental sensing and intelligent decision-m
 
 ---
 
-### ✨ Learning. Building. Improving. 🚀
+### ✨ Thanks for visiting my profile!
 
-Thanks for visiting my profile!v
+*Always learning, building and improving — one project and one problem at a time.* 🚀
