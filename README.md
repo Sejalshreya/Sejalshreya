@@ -14,6 +14,7 @@ I am passionate about problem-solving, building practical applications, and expl
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sejalshreya)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sejalshreya/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sejalshreya004@gmail.com)
 
 ---
 
@@ -121,7 +122,7 @@ An automated environmental control system designed to improve indoor ventilation
 - Integrated servo-based window control with manual override.
 - Built a real-time dashboard for environmental monitoring.
 
-🌐 [View Live Project](https://resilient-sopapillas-d306e1.netlify.app/)
+🔗 [View GitHub Repository](https://github.com/Sejalshreya/automatic-window-ventilation)
 
 ### 4. RF Signal Intelligence Dashboard
 
@@ -168,11 +169,11 @@ An interactive dashboard for RF signal visualization, spectrogram analysis and s
 
 ## 🎓 Education
 
-| Qualification | Institution | Year | Score |
-|---|---|---|---|
-| B.Tech CSE (Data Science) | Dayananda Sagar University | 2024–2028 | **CGPA: 8.3** |
-| Class XII – PCMC | Dr. DY Patil Pushapalata Patil International School | 2023 
-| Class X | DAV Public School | 2021
+| Qualification | Institution | Year |
+|---|---|---|
+| B.Tech CSE (Data Science) | Dayananda Sagar University | 2024–2028 |
+| Class XII – PCMC | Dr. DY Patil Pushapalata Patil International School | 2023 |
+| Class X | DAV Public School | 2021 |
 
 ---
 
@@ -208,4 +209,4 @@ Exploring IoT-based automation, environmental sensing and intelligent decision-m
 
 ### ✨ Learning. Building. Improving. 🚀
 
-Thanks for visiting my profile!
+Thanks for visiting my profile!v
